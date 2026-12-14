@@ -1,0 +1,34 @@
+# Karawang: Industrial (45 mdpl · Senja Baja, Kabut Fajar & Lampu Pabrik)
+# Generated from palette/karawang.json
+
+[colors.primary]
+background = "#1E242B"
+foreground = "#DCE3EA"
+
+[colors.cursor]
+text = "#14181D"
+cursor = "#E5A952"
+
+[colors.selection]
+text = "#DCE3EA"
+background = "#35404D"
+
+[colors.normal]
+black = "#252C35"
+red = "#E87A64"
+green = "#34D399"
+yellow = "#E5A952"
+blue = "#56B6C2"
+magenta = "#B49BF5"
+cyan = "#2DD4BF"
+white = "#C8D1DA"
+
+[colors.bright]
+black = "#5F6D7A"
+red = "#F59885"
+green = "#6EE7B7"
+yellow = "#F2CA85"
+blue = "#7AD0DC"
+magenta = "#CBB9F8"
+cyan = "#5EEAD4"
+white = "#DCE3EA"
