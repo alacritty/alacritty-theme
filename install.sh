@@ -45,7 +45,7 @@ activate_theme() {
     local temporary_link="$theme_root/.current.toml.$$"
 
     mkdir -p "$theme_root" "$(dirname "$config_file")"
-    ln -s "$theme_name" "$temporary_link"
+    ln -s "catalog/$theme_name" "$temporary_link"
     if ! python3 - "$config_file" "$current_link" <<'PY'
 import json
 import os
