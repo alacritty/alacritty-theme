@@ -7,6 +7,20 @@ emulator].
 
 ## Installation
 
+### Interactive installer
+
+Run the installer from a checkout of this repository:
+
+```sh
+./install.sh
+```
+
+Choose **Install or update all themes** to copy the collection, or **Switch
+installed theme** to activate another installed theme. The installer updates
+the `[general].import` setting in `~/.config/alacritty/alacritty.toml` and
+keeps a `.bak` copy before changing an existing configuration. It requires
+Bash and Python 3.
+
 ### Imports
 
 Clone the repository, or download the theme of your choice:
